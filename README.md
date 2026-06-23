@@ -1,0 +1,3 @@
+put in .env your api key 
+
+API_KEY=abc123...
